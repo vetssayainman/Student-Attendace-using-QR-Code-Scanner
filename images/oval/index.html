@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+
+<html>
+<header>
+    <title>OVAL</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</header>
+
+<body>
+    <h1 style="text-align: center; background: #000; color: antiquewhite; font-weight: 100;">Oval, ano tara?</h1>
+    <div style="display: flex; margin: auto; justify-content: center; gap: 20px;">
+    <button onclick="yis()" style=" border: 10px groove; border-radius: 10px; background: #00ff00; height: 100; width: 100;">YES</button>
+    <button onclick="no()" style=" border: 10px groove; border-radius: 10px; background: #00ff00; height: 100; width: 100;">NO</button>
+    </div>
+
+    <div  id="win" style="display: none; margin: auto; align-content: center; height: 2000;">
+    <img height="500" width="700" src="takbos/love.jpg">
+    <img height="500" width="700" src="takbos/running.jpg">
+    <audio id="musika" loop>"
+        <source src="takbos/44bars.mp3" type="audio/mpeg">
+    </audio>
+
+    <audio id="sad" loop>"
+        <source src="takbos/dubist.mp3" type="audio/mpeg">
+    </audio>
+
+    </div>
+
+    <div id="nope" style="display: none; margin: auto; height: 100;">
+        <img id="noo"  src="takbos/ruru.jpg">
+
+    </div>
+
+    <script>
+        const sadboi = [
+        
+            "takbos/cry.jpg",
+            "takbos/getaway.jpg",
+            "takbos/beg.jpg",
+            "takbos/me.jpg",
+            "takbos/cry.jpg",
+            "takbos/ruru.jpg",
+
+        ]
+        let index = 0;
+        let win = false;
+
+        function no() {
+            if (win) return;
+            document.getElementById("nope").style.display ="block";
+            const musika = document.getElementById("sad");
+            const imgs = document.getElementById("noo");
+            imgs.src = sadboi[index]
+            index = (index + 1) % sadboi.length;
+            musika.play();
+
+        }   
+
+
+        function yis(){
+            win = true;
+            document.getElementById("win").style.display = "block";
+            const musika = document.getElementById("musika");
+            musika.play();
+        }
+    </script>
+
+</body>
+
+</html>

@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+
+<html>
+<head>
+    <title>Login</title>
+</head>
+<body>
+    <h1>Please fill all the requirements</h1>
+    <form>
+        <label for="username" title="Username">Username:</label>
+        <input type="text" id="username" name="username" required placeholder="bob123">
+        <br><br>
+        <label for="password" title="Password">Password:</label>
+        <input type="password" id="password" name="password" required placeholder="123456" maxlength="8">
+        <br><br>
+        <label for="gmail" title="Email">Email:</label>
+        <input type="email" id="gmail" name="gmail" required placeholder="bob@example.com">
+        <br><br>
+        <label for="birthday" title="Birthday">Birthday:</label>
+        <input type="date" id="birthday" name="birthday" required>
+        <br><br>
+        <label for="quantity" title="Quantity">Quantity:</label>
+        <input type="number" id="quantity" name="Quantity" min="0" max="8" value="1">
+        <br><br>
+
+        <div>
+            <label>Title</label>
+            <br>
+            <label for="MR.">MR.</label>
+            <input type="radio" id="MR." name ="Title" value="Mr" checked>
+            <label for="MRS.">MRS.</label>
+            <input type="radio" id="MRS." name ="Title" value="Mrs">
+            <label for="MS.">MS.</label>
+            <input type="radio" id="MS." name ="Title" value="Ms">
+
+        </div>
+        <div>
+            <label for="payment">Payment Method</label>
+            <select id="payment" name="payment">
+                <option value="Gcash">Gcash</option>
+                <option value="PayPal">PayPal</option>
+                <option value="Palawan">Palawan</option>
+            </select>
+        </div>
+        <input type="submit" value="Login">
+        <input type="reset">
+
+        
+    </form>
+</body>
+</html>
